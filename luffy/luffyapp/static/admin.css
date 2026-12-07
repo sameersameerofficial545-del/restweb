@@ -1,0 +1,131 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+}
+
+/* Background */
+
+.container {
+    min-height: 100vh;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.30),
+    rgba(0,0,0,0.30)),
+    url("luffy/luffyapp/static/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    padding: 15px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: aliceblue;
+    width: 40%;
+    margin-left: auto;
+    padding: 18px;
+
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    color: #4b1c1c;
+    font-size: 17px;
+}
+
+/* Main Heading */
+
+h1 {
+    color: lightcyan;
+    font-size: 65px;
+    margin-top: 25px;
+    margin-bottom: 70px;
+    margin-left: 20px;
+    letter-spacing: 3px;
+}
+
+/* Team Cards */
+
+.team {
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+    padding: 10px;
+}
+
+.member {
+    background-color: #fff8dc;
+
+    width: 16%;
+    min-height: 350px;
+
+    text-align: center;
+    padding: 18px 10px;
+
+    border-radius: 12px;
+}
+
+.member img {
+    width: 180px;
+    height: 220px;
+
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.member h2 {
+    font-size: 19px;
+    margin-top: 15px;
+    color: #4b1600;
+}
+
+.member p {
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+/* Footer */
+
+footer {
+    background-color: rgb(134, 31, 31);
+    color: black;
+    text-align: center;
+    padding: 8px;
+    margin-top: 50px;
+}
+
+/* Mobile View */
+
+@media (max-width: 900px) {
+    .team {
+        flex-wrap: wrap;
+    }
+
+    .member {
+        width: 30%;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .member {
+        width: 90%;
+    }
+
+    nav {
+        width: 100%;
+    }
+}

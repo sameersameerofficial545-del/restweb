@@ -1,0 +1,102 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    min-height: 100vh;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ),
+    url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Navigation bar */
+
+nav {
+    background-color: white;
+    width: 45%;
+    margin-left: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav a {
+    color: #800000;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Main content */
+
+.content {
+    padding: 25px;
+}
+
+h1 {
+    font-size: 75px;
+    color: #ffd700;
+    letter-spacing: 5px;
+}
+
+h2 {
+    font-size: 45px;
+    color: white;
+}
+
+h3 {
+    font-size: 30px;
+    margin-top: 10px;
+    color: #ffd700;
+}
+
+.slogan {
+    text-align: center;
+    font-size: 22px;
+    font-style: italic;
+    margin: 25px;
+}
+
+.description {
+    text-align: center;
+    font-size: 19px;
+    margin: 20px;
+}
+
+/* Images */
+
+.images {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    gap: 30px;
+}
+
+.images img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+/* Footer */
+
+footer {
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
